@@ -1,0 +1,16 @@
+{
+  "name": "whatsmarket",
+  "version": "1.0.0",
+  "description": "Lista de Mercado Inteligente para WhatsApp — botões, categorias, ordem automática",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["whatsapp", "mercado", "lista", "compras", "bot"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
